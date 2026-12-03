@@ -72,7 +72,7 @@ We believe great software should be powerful, accessible, and continuously impro
 
 ## Stay Connected
 
-🌐 Website: https://ahead.best
+🌐 Website: https://www.soaxlabs.xyz/
 
 For updates, project announcements, and future releases, visit our website and follow the latest developments from Soax Labs.
 
