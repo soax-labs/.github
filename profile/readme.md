@@ -1,86 +1,53 @@
 <p align="center">
-  <img src="logo.png" alt="Soax Labs Logo" width="220">
+  <img src="logo.png" alt="Soax Labs logo" width="220">
 </p>
 
-# Soax Labs
+<h1 align="center">Soax Labs</h1>
 
-<div align="center">
+<p align="center">
+  Small, useful apps for the things you do every day.
+</p>
 
-### Building the Future of Roblox Tools & Software
-
-[Website](https://www.soaxlabs.xyz/)
-
-</div>
-
----
-
-## About Us
-
-**Soax Labs** is a development organization focused on creating innovative software solutions for the Roblox ecosystem. We specialize in high-performance client development, user-focused tooling, and advanced technologies designed to enhance the overall experience for our community.
-
-Our mission is to deliver reliable, modern, and continuously evolving products while maintaining a strong commitment to quality, security, and user experience.
+<p align="center">
+  <a href="https://soaxlabs.xyz">Website</a> ·
+  <a href="https://discord.gg/raJBnFbeqf">Discord</a> ·
+  <a href="https://github.com/binx-ux/Ryven">Ryven on GitHub</a>
+</p>
 
 ---
 
-## Our Products
+## About us
 
-### Roblox Client
+Soax Labs is a small team building software for Windows. We keep our tools fast, easy to understand and quiet in the background, and we build in the open where we can.
 
-Our flagship product is a custom Roblox client designed to provide enhanced functionality, improved performance, and a streamlined user experience.
+## Products
 
-Key focuses include:
+### Ryven: available now
 
-- Optimized performance
-- Modern user interface
-- Regular feature updates
-- Continuous stability improvements
-- Community-driven development
+A free, open-source launcher for Roblox on Windows.
 
----
+- Pick cursors, shift lock cursors and fonts from the Library, or import your own
+- Switch graphics profiles in one click
+- Edit Fast Flags with a built-in editor
+- Share your whole setup with friends as a single file
 
-## Research & Development
+[Download the latest release](https://github.com/binx-ux/Ryven/releases/latest) · [Website](https://soaxlabs.xyz/ryven/) · [Docs](https://soaxlabs.xyz/ryven/docs/) · [Source code](https://github.com/binx-ux/Ryven)
 
-At Soax Labs, innovation never stops.
+Ryven is built on [Bloxstrap](https://github.com/bloxstraplabs/bloxstrap) under the MIT license. It's not affiliated with Roblox Corporation.
 
-Our team is actively researching and developing new projects across multiple areas of software engineering, including:
+### Solance Browser: coming soon
 
-- Advanced Roblox tooling
-- Desktop applications
-- Performance optimization technologies
-- User experience enhancements
-- Experimental development projects
+A browser built around privacy and personalisation. It's in development now. [See the Solance page](https://soaxlabs.xyz/solance/).
 
-As these projects mature, additional information will be released through our official channels.
+## Get help or get involved
 
----
-
-## Why Choose Soax Labs?
-
-- Professional development standards
-- Consistent product updates
-- Dedicated research and innovation
-- Strong focus on performance and reliability
-- Community-oriented development approach
+- **Questions and news:** join the [Discord](https://discord.gg/raJBnFbeqf)
+- **Found a bug in Ryven?** [Open an issue](https://github.com/binx-ux/Ryven/issues)
+- **Read the docs:** [Ryven docs](https://soaxlabs.xyz/ryven/docs/) and [FAQ](https://soaxlabs.xyz/ryven/faq/)
 
 ---
 
-## Vision
-
-We believe great software should be powerful, accessible, and continuously improving. At Soax Labs, our goal is to create products that push the boundaries of what is possible while maintaining exceptional quality and user satisfaction.
-
----
-
-## Stay Connected
-
-🌐 Website: https://www.soaxlabs.xyz/
-
-For updates, project announcements, and future releases, visit our website and follow the latest developments from Soax Labs.
-
----
-
-<div align="center">
-
-**Soax Labs**  
-*Innovating Today. Building Tomorrow.*
-
-</div>
+<p align="center">
+  <b>Soax Labs</b><br>
+  <i>Small tools, done well.</i>
+</p>
