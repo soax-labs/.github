@@ -64,7 +64,7 @@ A browser built around privacy and personalisation, with strong privacy protecti
   <tr>
     <td align="center" width="200">
       <a href="https://github.com/kynvyr">
-        <img src="https://github.com/kynvyr.png?size=200" width="96" height="96" alt="binx-ux"><br>
+        <img src="https://github.com/kynvyr.png?size=200" width="96" height="96" alt="kynvyr"><br>
         <b>@kynvyr</b>
       </a><br>
       <sub>Owner &amp; Founder</sub>
