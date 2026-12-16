@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://soaxlabs.xyz"><img src="https://img.shields.io/badge/Website-soaxlabs.xyz-F5F5F7?style=for-the-badge&labelColor=070709" alt="Website: soaxlabs.xyz"></a>
   <a href="https://discord.gg/raJBnFbeqf"><img src="https://img.shields.io/badge/Discord-Join-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=070709" alt="Join the Discord"></a>
-  <a href="https://github.com/binx-ux/Ryven"><img src="https://img.shields.io/badge/Ryven-Source-7B1FE6?style=for-the-badge&logo=github&logoColor=white&labelColor=070709" alt="Ryven source code"></a>
+  <a href="https://github.com/soax-labs/Ryven"><img src="https://img.shields.io/badge/Ryven-Source-7B1FE6?style=for-the-badge&logo=github&logoColor=white&labelColor=070709" alt="Ryven source code"></a>
 </p>
 
 We're **Soax Labs**, a small team building software for Windows. We keep our tools fast, easy to understand and quiet in the background, and we build in the open where we can.
@@ -17,9 +17,9 @@ We're **Soax Labs**, a small team building software for Windows. We keep our too
 ## Ryven
 
 <p>
-  <a href="https://github.com/binx-ux/Ryven/releases/latest"><img src="https://img.shields.io/github/v/release/binx-ux/Ryven?style=flat-square&color=7B1FE6&label=latest" alt="Latest release"></a>
-  <a href="https://github.com/binx-ux/Ryven/releases"><img src="https://img.shields.io/github/downloads/binx-ux/Ryven/total?style=flat-square&color=7B1FE6" alt="Total downloads"></a>
-  <a href="https://github.com/binx-ux/Ryven/blob/main/LICENSE"><img src="https://img.shields.io/github/license/binx-ux/Ryven?style=flat-square&color=7B1FE6" alt="License"></a>
+  <a href="https://github.com/soax-labs/Ryven/releases/latest"><img src="https://img.shields.io/github/v/release/soax-labs/Ryven?style=flat-square&color=7B1FE6&label=latest" alt="Latest release"></a>
+  <a href="https://github.com/soax-labs/Ryven/releases"><img src="https://img.shields.io/github/downloads/soax-labs/Ryven/total?style=flat-square&color=7B1FE6" alt="Total downloads"></a>
+  <a href="https://github.com/soax-labs/Ryven/blob/main/LICENSE"><img src="https://img.shields.io/github/license/soax-labs/Ryven?style=flat-square&color=7B1FE6" alt="License"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-7B1FE6?style=flat-square" alt="Windows 10 and 11">
 </p>
 
@@ -40,7 +40,7 @@ We're **Soax Labs**, a small team building software for Windows. We keep our too
 </p>
 
 <p align="center">
-  <a href="https://github.com/binx-ux/Ryven/releases/latest"><b>⬇️ Download Ryven</b></a> ·
+  <a href="https://github.com/soax-labs/Ryven/releases/latest"><b>⬇️ Download Ryven</b></a> ·
   <a href="https://soaxlabs.xyz/ryven/">Website</a> ·
   <a href="https://soaxlabs.xyz/ryven/docs/">Docs</a> ·
   <a href="https://soaxlabs.xyz/ryven/faq/">FAQ</a>
@@ -91,7 +91,7 @@ A browser built around privacy and personalisation, with strong privacy protecti
 ## Get help or get involved
 
 - 💬 **Questions and news:** join the [Discord](https://discord.gg/raJBnFbeqf)
-- 🐛 **Found a bug in Ryven?** [Open an issue](https://github.com/binx-ux/Ryven/issues)
+- 🐛 **Found a bug in Ryven?** [Open an issue](https://github.com/soax-labs/Ryven/issues)
 - 📖 **Learn more:** read the [Ryven docs](https://soaxlabs.xyz/ryven/docs/) and [FAQ](https://soaxlabs.xyz/ryven/faq/)
 
 <p align="center">
