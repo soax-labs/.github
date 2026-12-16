@@ -63,9 +63,9 @@ A browser built around privacy and personalisation, with strong privacy protecti
 <table>
   <tr>
     <td align="center" width="200">
-      <a href="https://github.com/binx-ux">
-        <img src="https://github.com/binx-ux.png?size=200" width="96" height="96" alt="binx-ux"><br>
-        <b>@binx-ux</b>
+      <a href="https://github.com/kynvyr">
+        <img src="https://github.com/kynvyr.png?size=200" width="96" height="96" alt="binx-ux"><br>
+        <b>@kynvyr</b>
       </a><br>
       <sub>Owner &amp; Founder</sub>
     </td>
