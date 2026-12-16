@@ -25,7 +25,7 @@ We're **Soax Labs**, a small team building software for Windows. We keep our too
 
 **Launch Roblox your way.** Ryven is a free, open-source Roblox launcher for Windows.
 
-| | |
+| Feature | What it does |
 |---|---|
 | 🎨 **Library** | Cursors, shift lock cursors and fonts in one click, or import your own |
 | ⚡ **Graphics profiles** | Switch between performance and quality presets instantly |
