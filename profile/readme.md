@@ -76,6 +76,13 @@ A browser built around privacy and personalisation, with strong privacy protecti
       </a><br>
       <sub>Lead Developer</sub>
     </td>
+    <td align="center" width="200">
+      <a href="https://github.com/jci4">
+        <img src="https://github.com/jci4.png?size=200" width="96" height="96" alt="jci4"><br>
+        <b>@jci4</b>
+      </a><br>
+      <sub>Developer</sub>
+    </td>
   </tr>
 </table>
 
