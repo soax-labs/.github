@@ -31,5 +31,5 @@ You can [try the offline prototype](https://github.com/soax-labs/Solance-Browser
 | Who | What we do |
 | --- | --- |
 | <img src="https://github.com/kynvyr.png?size=80" width="32" align="middle" alt=""> **[Kyn](https://github.com/kynvyr)** | CEO, owner and founder. Builds our APIs and has the final say on which changes get pushed. |
-| <img src="https://github.com/vladimiryaroslav.png?size=80" width="32" align="middle" alt=""> **[Xryn](https://github.com/vladimiryaroslav)** | Co-owner. Leads development and AI systems. Set up the Solance project structure. |
+| <img src="https://github.com/vladimiryaroslav.png?size=80" width="32" align="middle" alt=""> **[Xryn](https://github.com/vladimiryaroslav)** | Co-founder and head of development. Leads our work on AI systems. Set up the Solance project structure. |
 | <img src="https://github.com/jci4.png?size=80" width="32" align="middle" alt=""> **[jci4](https://github.com/jci4)** | Developer. Also works on [Steamware](https://github.com/jci4/steamware), a Windows companion app for Steam. |
