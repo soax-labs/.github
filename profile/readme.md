@@ -33,3 +33,18 @@ You can [try the offline prototype](https://github.com/soax-labs/Solance-Browser
 | <img src="https://github.com/kynvyr.png?size=80" width="32" align="middle" alt=""> **[Kyn](https://github.com/kynvyr)** | CEO, owner and founder. Builds our APIs and has the final say on which changes get pushed. |
 | <img src="https://github.com/vladimiryaroslav.png?size=80" width="32" align="middle" alt=""> **[Xryn](https://github.com/vladimiryaroslav)** | Co-founder and head of development. Leads our work on AI systems. Set up the Solance project structure. |
 | <img src="https://github.com/jci4.png?size=80" width="32" align="middle" alt=""> **[jci4](https://github.com/jci4)** | Developer. Also works on [Steamware](https://github.com/jci4/steamware), a Windows companion app for Steam. |
+
+## We're hiring
+
+**All roles are currently unpaid.** We're a new team and we don't have any paid apps yet. That may change as Soax Labs grows, but we can't promise future pay.
+
+| Open role | What you'd work on |
+| --- | --- |
+| Developer | Fix bugs in Ryven, build Windows features or work on the Solance browser interface. |
+| Advertiser | Make short demos, write release announcements and share them in communities that welcome promotion. |
+| AI specialist | Work exclusively with and report directly to [Xryn](https://github.com/vladimiryaroslav) on AI prototypes and testing. |
+| QA tester | Try new builds on Windows, reproduce issues and check that fixes work before release. |
+| UI designer | Design launcher screens and browser layouts, then test how they work with a keyboard and at different screen sizes. |
+| Documentation writer | Turn common Discord questions into setup guides, troubleshooting steps and FAQ entries. |
+
+Interested? [Join our Discord](https://discord.gg/raJBnFbeqf) and tell us which role you'd like and what you'd want to work on. If you have a project or example you're proud of, share a link.
